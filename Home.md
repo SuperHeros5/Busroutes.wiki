@@ -13,3 +13,8 @@ REST API URL:
 
 http://vdesntcs0587:8095/sample/restApi/helloworld/place?place=Gachibowli Junction
 
+Create image from SVG:
+http://picsvg.com/
+
+Convert SVG to image:
+http://www.zamzar.com/
