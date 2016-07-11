@@ -11,3 +11,5 @@ To Adibatla : http://www.jsoneditoronline.org/?id=b6d88fcb7d41bde87eaf3f16f79c4f
 
 REST API URL:
 
+http://vdesntcs0587:8095/sample/restApi/helloworld/place?place=Gachibowli Junction
+
