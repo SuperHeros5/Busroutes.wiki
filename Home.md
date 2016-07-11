@@ -3,7 +3,7 @@ Welcome to the Busroutes wiki!
 1. Set up the workspace
 2. Commit all the changes done by each individual
 
-JSON URL:
+JSON URLs:
 
 From Adibatla : http://www.jsoneditoronline.org/?id=c6308483820ba7bd2eef6c054ade43fa
 
