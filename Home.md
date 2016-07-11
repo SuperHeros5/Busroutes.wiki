@@ -5,5 +5,9 @@ Welcome to the Busroutes wiki!
 
 JSON URL:
 
+From Adibatla : http://www.jsoneditoronline.org/?id=c6308483820ba7bd2eef6c054ade43fa
+
+To Adibatla : http://www.jsoneditoronline.org/?id=b6d88fcb7d41bde87eaf3f16f79c4f94
+
 REST API URL:
 
