@@ -18,3 +18,6 @@ http://picsvg.com/
 
 Convert SVG to image:
 http://www.zamzar.com/
+
+Remove bachground image:
+http://www169.lunapic.com/
