@@ -13,6 +13,9 @@ From Adibatla : http://www.jsoneditoronline.org/?id=c6308483820ba7bd2eef6c054ade
 
 To Adibatla : http://www.jsoneditoronline.org/?id=b6d88fcb7d41bde87eaf3f16f79c4f94
 
+MLab Mongodb url:C:\Program Files\MongoDB\Server\3.0\bin>mongoimport -h ds015335.mlab.com:15335 -
+d busroutes -c busroutes -u siva -p siva --jsonArray D:\Busroutes.json
+
 REST API URL:
 
 http://vdesntcs0587:8095/sample/restApi/helloworld/place?place=Gachibowli Junction
