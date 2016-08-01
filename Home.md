@@ -42,6 +42,10 @@ Maven project:
 
 http://www.java4s.com/web-services/jersey-hello-world-example-using-jax-rs-specification/
 
+Depolyment in Heroku:
+
+https://devcenter.heroku.com/articles/java-webapp-runner
+
 public class HelloWorld{
 
      public static void main(String []args){
