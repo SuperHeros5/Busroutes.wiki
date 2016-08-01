@@ -38,6 +38,10 @@ https://scotch.io/tutorials/build-a-mobile-app-with-angular-2-and-ionic-2
 Ionic tutorial:
 http://ionicframework.com/docs/v2/resources/developer-tips/#using-genymotion-android
 
+Maven project:
+
+http://www.java4s.com/web-services/jersey-hello-world-example-using-jax-rs-specification/
+
 public class HelloWorld{
 
      public static void main(String []args){
