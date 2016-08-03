@@ -46,6 +46,8 @@ Depolyment in Heroku:
 
 https://devcenter.heroku.com/articles/java-webapp-runner
 
+http://ec2-52-66-113-33.ap-south-1.compute.amazonaws.com:8092/BusRoutesApi-0.0.1-SNAPSHOT/restApi/helloworld/toadibatla?place=Gachibowli Junction
+
 public class HelloWorld{
 
      public static void main(String []args){
