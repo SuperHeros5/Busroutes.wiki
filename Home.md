@@ -19,6 +19,7 @@ d busroutes -c busroutes -u siva -p siva --jsonArray D:\Busroutes.json
 REST API URL:
 
 http://vdesntcs0587:8095/sample/restApi/helloworld/place?place=Gachibowli Junction
+https://d11980f8.ngrok.io/BusRoutesApi-0.0.1-SNAPSHOT/restApi/helloworld/xml
 
 Create image from SVG:
 http://picsvg.com/
